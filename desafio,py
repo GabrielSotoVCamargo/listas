@@ -1,0 +1,23 @@
+
+alunos = []
+for i in range(3):
+    nome = input("Informe o nome do aluno: ")
+    nota1 = float(input("Informe a primeira nota do aluno: "))
+    nota2 = float(input("Informe a segunda nota do aluno: "))
+      
+    media = (nota1 + nota2) / 2
+
+    aluno = {
+    "nome": nome,
+    "nota1": nota1,
+    "nota2": nota2,
+    "media": media
+}
+    
+    if media >= 7:
+        print(f"Parabéns {nome}, você foi aprovado com média {media:.1f}")
+    else:
+        print(f"{nome}, você foi reprovado com média {media:.1f}")
+    
+    alunos.append((aluno))
+
